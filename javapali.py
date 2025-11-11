@@ -1,9 +1,12 @@
-def is_palindrome(s):
-    return s == s[::-1]
-text = "madam"
-
-
-if is_palindrome(text):
-    print(f"'{text}' is a palindrome.")
+import sys
+if len(sys.argv) == 2:
+    script_name = sys.argv[0]
+    string = sys.argv[1]
 else:
-    print(f"'{text}' is not a palindrome.")
+    script_name = sys.argv[0]
+    string = "madam"
+print("Invalid input using default values")
+if string == string[::-1]:
+    print(string, "is a palindrome")
+else:
+    print(string, "is not a palindrome")
